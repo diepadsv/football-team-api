@@ -1,7 +1,7 @@
 services:
   mongodb:
     image: mongo:8
-    container_name: football-mongo
+    container_name: sport-mongo
     ports:
       - "27018:27017"
     volumes:

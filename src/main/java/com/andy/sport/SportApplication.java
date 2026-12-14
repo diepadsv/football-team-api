@@ -1,13 +1,13 @@
-package com.andy.football;
+package com.andy.sport;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class FootballTeamApiApplication {
+public class SportApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(FootballTeamApiApplication.class, args);
+        SpringApplication.run(SportApplication.class, args);
     }
 
 }

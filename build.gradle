@@ -6,7 +6,7 @@ plugins {
 
 group = 'com.andy'
 version = '0.0.1-SNAPSHOT'
-description = 'football-team-api'
+description = 'sport-team-api'
 
 java {
     toolchain {
