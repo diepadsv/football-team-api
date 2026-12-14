@@ -2,4 +2,4 @@ spring:
   application:
     name: football-team-api
   mongodb:
-    uri: mongodb://localhost:27018/football
+    uri: mongodb://localhost:27018/sport
